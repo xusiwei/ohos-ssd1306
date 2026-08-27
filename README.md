@@ -1,3 +1,5 @@
+
+
 # harmonyos-ssd1306
 
 
@@ -6,7 +8,7 @@
 
 * 内置了128*64 bit的内存缓冲区，支持全屏刷新;
 * 优化了屏幕刷新速率，实测最大帧率10fps;
-* `libm_port`是从musl libc中抽取的`sin`和`cos`的实现;
+* `libm_port`是从FreeBSD libmsun中抽取的`sin`和`cos`的实现;
 * `gif2imgs.py` 可用于将gif动图中的帧分离出来;
 * `img2code.py` 可用于将图片转为C数组，每个字节表示8个像素；
 
